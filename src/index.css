@@ -1,0 +1,88 @@
+@import "@fontsource/space-grotesk/400.css";
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/600.css";
+@import "@fontsource/space-grotesk/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #ffffff;
+  background: #000000;
+  font-family:
+    "Space Grotesk",
+    Inter,
+    "Helvetica Neue",
+    Helvetica,
+    Arial,
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #000000;
+}
+
+body {
+  min-width: 320px;
+}
+
+canvas {
+  display: block;
+}
+
+::selection {
+  color: #000000;
+  background: #ffffff;
+}
+
+@media (max-width: 720px) {
+  main p {
+    font-size: 9px;
+    letter-spacing: 0.11em;
+  }
+
+  main p:nth-of-type(1) {
+    top: 18px;
+    left: 18px;
+    max-width: calc(100vw - 36px);
+  }
+
+  main p:nth-of-type(2) {
+    top: 60vh;
+    left: 18px;
+    max-width: 86px;
+  }
+
+  main p:nth-of-type(3) {
+    top: 38vh;
+    right: 18px;
+    max-width: 96px;
+  }
+
+  main p:nth-of-type(4) {
+    bottom: 28px;
+    left: 18px;
+  }
+
+  main p:nth-of-type(5) {
+    right: 18px;
+    bottom: 28px;
+  }
+}
